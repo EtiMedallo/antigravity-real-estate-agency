@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.ipynb_checkpoints
+
+# Next.js & Node (just in case they leak up)
+node_modules/
+.next/
+out/
+build/
+.turbo
+
+# Environment / Secret keys
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env*.local
+
+# System/OS files
+.DS_Store
+Thumbs.db
+
+# Project outputs
+output/casa_bosque_content.md
+output/loft_industrial_content.md
+output/casa_bosque_comparison.md
+output/loft_industrial_comparison.md
+output/*_storyboard.json
